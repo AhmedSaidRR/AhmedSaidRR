@@ -1,4 +1,11 @@
- # Ahmed Elshamy
+<p align="center">
+  <img src="header.svg" alt="Ahmed Elshamy, data engineer in Cairo" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/ahmed-elshamy-3a3148253"><img src="https://img.shields.io/badge/LinkedIn-ahmed--elshamy-1f6feb?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1220" alt="LinkedIn"></a>
+  <a href="mailto:ahmed.s.elshamyrr@gmail.com"><img src="https://img.shields.io/badge/Email-say_hello-38bdf8?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1220" alt="Email me"></a>
+</p>
 
 I'm a data engineer from Egypt. I graduated in 2026 in Artificial Intelligence from Menofia University, and since then I've been building pipelines end to end: a stream from Kafka into Spark, a warehouse modelled with dbt, a scraper that feeds a star schema through Airflow, and a small lake on S3 that I read with Athena.
 
@@ -18,7 +25,16 @@ I'm looking for a data engineer role in Egypt or the Gulf, and I'm open to AI en
 
 ## What I work with
 
-Python, SQL, Kafka, Spark Structured Streaming, Airflow, dbt, PostgreSQL, Docker, GitHub Actions, AWS (S3, Glue, Athena), Power BI, Plotly and Dash.
+| Area | Tools |
+| --- | --- |
+| Languages | Python, SQL |
+| Streaming and processing | Apache Kafka, Spark Structured Streaming |
+| Orchestration and modelling | Apache Airflow, dbt |
+| Storage and warehousing | PostgreSQL, Amazon S3 |
+| Cloud | AWS: Glue, Athena, IAM |
+| Containers and CI | Docker, Docker Compose, GitHub Actions |
+| Dashboards | Power BI, Streamlit, Plotly, Dash |
+| AI applications | FastAPI, LangGraph, Pinecone, RAG |
 
 ## Say hello
 
