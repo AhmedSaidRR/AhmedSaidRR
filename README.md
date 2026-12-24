@@ -1,6 +1,6 @@
-# Ahmed Elshamy
+ # Ahmed Elshamy
 
-I'm a data engineer from Egypt. I graduated in 2026 in Artificial Intelligence from Menofia University, after a machine learning internship at the National Telecommunication Institute in 2025, and since then I've been building pipelines end to end: a stream from Kafka into Spark, a warehouse modelled with dbt, a scraper that feeds a star schema through Airflow, and a small lake on S3 that I read with Athena.
+I'm a data engineer from Egypt. I graduated in 2026 in Artificial Intelligence from Menofia University, and since then I've been building pipelines end to end: a stream from Kafka into Spark, a warehouse modelled with dbt, a scraper that feeds a star schema through Airflow, and a small lake on S3 that I read with Athena.
 
 The part I care about is what happens after the code runs once. Whether the numbers in the dashboard are the numbers that went in, whether a rerun doubles a day of data, and what the pipeline does when the stream stops at 3 AM. Most of the repos below are about that.
 
