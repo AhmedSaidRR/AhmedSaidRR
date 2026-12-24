@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="header.svg" alt="Ahmed Elshamy, data engineer in Cairo" width="100%">
+  <img src="header.svg?v=2" alt="Ahmed Elshamy, data engineer in Cairo" width="100%">
 </p>
 
 <p align="center">
